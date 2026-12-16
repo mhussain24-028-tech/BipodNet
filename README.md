@@ -142,6 +142,13 @@ Open `http://localhost:8000` in Chrome or Edge.
 - **Moisture Probe Calibration:** Analog flood thresholds vary slightly across water purity and require field calibration per enclosure before mass deployment.
 - **Cloud Persistence & Range:** Serverless Vercel storage is ephemeral across cold starts (next step: persistent PostgreSQL/Supabase backend), and ESP-NOW (~200–400 m/hop) will be upgraded to **SX1278/SX1262 LoRa** (1+ km/hop) with solar-charged 18650 cells for river-island deployment.
 
+## Real-World Testing & Changes Made (PS-7 Requirement)
+During build day testing from my room in Guwahati, I tested the setup with **3 real people** outside the project team and adjusted the system based on their feedback:
+
+- **Tester 1 (Brother — Separate Room):** Operated the family SOS node from a separate room with walls between us. He pointed out that under stress or low light, a family member needs unmistakable confirmation that the alert actually went through—so I kept the solid green ACK LED behavior clear and immediate once the gateway receives the signal.
+- **Tester 2 (Cousin Brother — ~50 Meters Away):** Walked roughly 50 meters away from the house to test relay/gateway reach and response from a distance. Watching how packets jumped and how the responder side handled incoming alerts reinforced keeping the hop count, signal status, and buzzer/alert cues easy to read at a glance.
+- **Tester 3 (Local Household / Volunteer Tester):** Checked the web triage interface in regional language mode (**Assamese / Hindi**) and tested reading alerts on a phone screen. Their feedback highlighted keeping labels simple and switching to high-contrast/sunlight readability (`A+`) so a volunteer can act quickly without getting stuck on English text or dim screens.
+
 ---
 
 ## 10. Estimated Prototype Cost
