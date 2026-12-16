@@ -28,8 +28,8 @@ During Assam's annual Brahmaputra floods, electrical grids and mobile telecom to
 | Resource | Link |
 | :--- | :--- |
 | **Live Web App (Vercel HTTPS)** | [https://bipod-net.vercel.app](https://bipod-net.vercel.app) |
-| **Demo Video 1 — Full End-to-End System** | [Watch Video 1](PASTE_VIDEO_1_LINK_HERE) |
-| **Demo Video 2 — Node-by-Node Hardware Breakdown** | [Watch Video 2](PASTE_VIDEO_2_LINK_HERE) |
+| **Demo Video 1 — Full End-to-End System** | [Watch Video 1](https://drive.google.com/file/d/1Hkey6uy_r3pQDp7TMk7q6NE_tOO7xtCe/view?usp=sharing) |
+| **Demo Video 2 — Node-by-Node Hardware Breakdown** | [Watch Video 2](https://drive.google.com/file/d/1QdVrDdkIxHBFIWetxgEhqzrNBNibXXUx/view?usp=sharing) |
 
 ---
 
