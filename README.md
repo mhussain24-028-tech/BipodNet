@@ -74,7 +74,7 @@ During Assam's annual Brahmaputra floods, electrical grids and mobile telecom to
 
 ## 6. Proof of Work — Hardware Build & GPS Verification
 
-Hardware build proofs are provided in the [`./assets`](./assets) folder along with GPS-tagged photos for clarity and verification that the entire hardware prototype was assembled and tested during the provided buildathon timeframe.
+Hardware build proofs are provided in the [`./assets`](./Assets) folder along with GPS-tagged photos for clarity and verification that the entire hardware prototype was assembled and tested during the provided buildathon timeframe.
 
 ---
 
