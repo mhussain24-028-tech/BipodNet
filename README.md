@@ -1,8 +1,8 @@
-# BIPODNET — Offline-First Emergency Flood & Disaster Mesh Network
+    # BIPODNET — Offline-First Emergency Flood & Disaster Mesh Network
 
-> **Built for Assam Floods:** Zero-internet, zero-cell-tower multi-hop SOS network with Store-and-Forward resilience, Bluetooth Offline PWA, multilingual rescue triage (Assamese / Hindi / English), and automatic Cloud Relief HQ sync.
+> **Built for Assam Floods (PS-7: Build for Bharat's Next 100 Million):** Zero-internet, zero-cell-tower multi-hop SOS network with Store-and-Forward resilience, Bluetooth Offline PWA, multilingual rescue triage (Assamese / Hindi / English), and automatic Cloud Relief HQ sync.
 
-[![Live PWA](https://img.shields.io/badge/Live_App-Vercel_HTTPS-000000?style=for-the-badge&logo=vercel)](bipod-net.vercel.app)
+[![Live PWA](https://img.shields.io/badge/Live_App-Vercel_HTTPS-000000?style=for-the-badge&logo=vercel)](https://bipod-net.vercel.app)
 [![Hardware](https://img.shields.io/badge/Hardware-ESP32_Multi--Hop_Mesh-ef4444?style=for-the-badge)](./Firmware)
 [![Offline First](https://img.shields.io/badge/Mode-Airplane_Mode_+_BLE-10b981?style=for-the-badge)](./web)
 
@@ -14,12 +14,12 @@ During Assam's annual Brahmaputra floods, electrical grids and mobile telecom to
 ## 2. The Solution — BIPODNET
 **BIPODNET** is a low-cost (< ₹2,000) hardware + software emergency rescue network that operates completely independently of telecom networks:
 
-* **Zero Telecom Dependency:** ESP32 nodes communicate peer-to-peer over **ESP-NOW** (100–200 m urban/indoor per hop, 300–400 m clear line-of-sight; modular upgrade path to **LoRa** for 500 m–1,000+ m per hop).
-* **End-to-End Victim Confirmation (ACK):** When Node C receives an SOS, an acknowledgment hops all the way back to Node A, turning the family's LED **solid green** so they know rescue has received their call.
-* **Store-and-Forward Outage Resilience:** If the rescue gateway (Node C) loses power or goes out of range, the intermediate relay (Node B) queues incoming alerts in memory, blinks its status LED, and automatically flushes every stored SOS the moment Node C returns.
-* **Auto Flood-Water Detection:** A moisture probe on Node A automatically triggers a `CRITICAL` flood alert if water enters the house while elderly or sleeping residents cannot reach the SOS button.
-* **Offline-First Multilingual Rescue App:** Node C bridges live mesh packets over **Bluetooth (BLE)** to a responder's smartphone running in **full Airplane Mode** (Service Worker + IndexedDB). Supports **অসমীয়া (Assamese), हिन्दी (Hindi), and English**, voice/siren alerts, and an **`A+` High-Contrast Sunlight Mode** for outdoor rescue boats.
-* **Automatic Cloud HQ Sync:** The instant a rescue phone regains 4G connectivity, all locally queued SOS and dispatch logs automatically sync to the **FastAPI Cloud Relief HQ** backend for ASDMA coordination.
+- **Zero Telecom Dependency:** ESP32 nodes communicate peer-to-peer over **ESP-NOW** (100–200 m urban/indoor per hop, 300–400 m clear line-of-sight; modular upgrade path to **LoRa** for 500 m–1,000+ m per hop).
+- **End-to-End Victim Confirmation (ACK):** When Node C receives an SOS, an acknowledgment hops all the way back to Node A, turning the family's LED **solid green** so they know rescue has received their call.
+- **Store-and-Forward Outage Resilience:** If the rescue gateway (Node C) loses power or goes out of range, the intermediate relay (Node B) queues incoming alerts in memory, blinks its status LED, and automatically flushes every stored SOS the moment Node C returns.
+- **Auto Flood-Water Detection:** A moisture probe on Node A automatically triggers a `CRITICAL` flood alert if water enters the house while elderly or sleeping residents cannot reach the SOS button.
+- **Offline-First Multilingual Rescue App:** Node C bridges live mesh packets over **Bluetooth (BLE)** to a responder's smartphone running in **full Airplane Mode** (Service Worker + IndexedDB). Supports **অসমীয়া (Assamese), हिन्दी (Hindi), and English**, voice/siren alerts, and an **`A+` High-Contrast Sunlight Mode** for outdoor rescue boats.
+- **Automatic Cloud HQ Sync:** The instant a rescue phone regains 4G connectivity, all locally queued SOS and dispatch logs automatically sync to the **FastAPI Cloud Relief HQ** backend for ASDMA coordination.
 
 ---
 
@@ -27,10 +27,9 @@ During Assam's annual Brahmaputra floods, electrical grids and mobile telecom to
 
 | Resource | Link |
 | :--- | :--- |
-| **Live Web App (Vercel HTTPS)** | [Open BIPODNET PWA](PASTE_YOUR_VERCEL_URL_HERE) |
+| **Live Web App (Vercel HTTPS)** | [https://bipod-net.vercel.app](https://bipod-net.vercel.app) |
 | **Demo Video 1 — Full End-to-End System** | [Watch Video 1](PASTE_VIDEO_1_LINK_HERE) |
-| **Demo Video 2 — Node C Gateway & Offline App** | [Watch Video 2](PASTE_VIDEO_2_LINK_HERE) |
-| **Demo Video 3 — Node-by-Node Hardware Breakdown** | [Watch Video 3](PASTE_VIDEO_3_LINK_HERE) |
+| **Demo Video 2 — Node-by-Node Hardware Breakdown** | [Watch Video 2](PASTE_VIDEO_2_LINK_HERE) |
 
 ---
 
@@ -73,18 +72,9 @@ During Assam's annual Brahmaputra floods, electrical grids and mobile telecom to
 
 ---
 
-## 6. Proof of Work — Build & GPS-Tagged Field Photos
+## 6. Proof of Work — Hardware Build & GPS Verification
 
-> Authentic hardware build and GPS-verified testing logs captured during development in Assam.
-
-| Hardware Build & Wiring | GPS-Tagged Build Verification |
-| :---: | :---: |
-| ![Hardware Build 1/GPS Photo](./assets/build_1.jpg) | 
-| ![Hardware Build 2/GPS Photo](./assets/build_2.jpg) | 
-
-| Offline PWA UI (Airplane Mode + BLE) | Performance / Gateway Telemetry |
-| :---: | :---: |
-| ![Offline Phone UI](./assets/ui_phone.jpg) | 
+Hardware build proofs are provided in the [`./assets`](./assets) folder along with GPS-tagged photos for clarity and verification that the entire hardware prototype was assembled and tested during the provided buildathon timeframe.
 
 ---
 
@@ -105,7 +95,7 @@ BipodNet/
 │       ├── app.js              # Web Bluetooth, IndexedDB Queue, Priority Triage, Voice
 │       ├── sw.js               # Service Worker for 100% Offline Airplane-Mode Load
 │       └── manifest.json       # Installable PWA Manifest
-├── assets/                     # Hardware build photos & GPS verification images
+├── assets/                     # Hardware build proof & GPS-tagged verification photos
 └── README.md
 ```
 
@@ -134,7 +124,27 @@ Open `http://localhost:8000` in Chrome or Edge.
 
 ---
 
-## 9. Estimated Prototype Cost & Scalability
+## 9. PS-7 Checklist, What Works & Honest Limitations
+
+### Completed Must-Haves (PS-7)
+- **Low-End Device Ready:** Zero-framework, ultra-lightweight vanilla HTML/CSS/JS frontend (< 25 KB) built for sub-3s load on low-end Android phones and throttled 4G.
+- **Regional Language Support:** Complete UI, household triage cards, and action instructions work end-to-end in **Assamese (অসমীয়া)**, **Hindi (हिन्दी)**, and **English**.
+- **Offline-First & Bad Network Resilience:** Multi-hop ESP-NOW mesh + Node B Store-and-Forward queue + Airplane-Mode Service Worker/IndexedDB PWA over Web Bluetooth + automatic cloud sync when 4G returns.
+- **Accessibility & Stretch Goals:** High-contrast outdoor sunlight mode (`A+`), audio/voice alert readouts, ARIA live announcements, and live impact metrics (`Total SOS`, `Active`, `Responded`, `Multi-Hop`, `Avg RSSI`).
+
+### What Works Today
+- Live 3-node multi-hop hardware transmission (`Node A → Node B → Node C`) with end-to-end ACK confirmation back to Node A's Green LED.
+- Unplugging Node C safely queues SOS packets on Node B and flushes them automatically upon power restore.
+- Live Web Bluetooth streaming into the deployed Vercel PWA while the Android phone is in Airplane Mode, followed by automatic FastAPI cloud sync on reconnection.
+
+### Honest Limitations & Next Steps
+- **Assamese Speech Synthesis:** Most Android/Windows devices lack a native OS `as-IN` TTS pack, so Assamese voice currently falls back phonetically; next step is bundling pre-recorded offline Assamese `.m4a` voice clips in the Service Worker cache.
+- **Moisture Probe Calibration:** Analog flood thresholds vary slightly across water purity and require field calibration per enclosure before mass deployment.
+- **Cloud Persistence & Range:** Serverless Vercel storage is ephemeral across cold starts (next step: persistent PostgreSQL/Supabase backend), and ESP-NOW (~200–400 m/hop) will be upgraded to **SX1278/SX1262 LoRa** (1+ km/hop) with solar-charged 18650 cells for river-island deployment.
+
+---
+
+## 10. Estimated Prototype Cost
 
 | Component | Est. Cost (INR) |
 | :--- | :---: |
@@ -144,10 +154,8 @@ Open `http://localhost:8000` in Chrome or Edge.
 | Soil Moisture Sensor, Buzzers, Tactile Buttons, LEDs | ₹140 |
 | **Total 3-Node Working Mesh** | **~₹1,990** |
 
-**Scalability Roadmap:** Drop-in **SX1278 / SX1262 LoRa transceivers** extend single-hop range from ~300 m to **1+ km** across flooded river islands (chars/chapories) in Assam, powered by 18650 Li-ion cells + 5V solar trickle charging.
-
 ---
 
-## 10. Author
+## 11. Author
 **MD Mehtab Hussain** — Solo Developer  
 Electrical Engineering, Assam Engineering College, Guwahati, Assam
