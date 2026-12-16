@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="as">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090a0d" />
+  <title>BIPODNET — Offline Flood &amp; Emergency Mesh</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <strong id="t-title">BIPODNET</strong>
+        <span id="net-badge" class="chip chip-off">OFFLINE</span>
+      </div>
+      <div class="controls" role="group" aria-label="Language and Accessibility">
+        <div class="seg-group">
+          <button class="seg" data-lang="as" aria-label="Assamese">অসমীয়া</button>
+          <button class="seg" data-lang="hi" aria-label="Hindi">हिन्दी</button>
+          <button class="seg" data-lang="en" aria-label="English">EN</button>
+        </div>
+        <button id="btn-large" class="seg seg-solo" aria-pressed="false" aria-label="High Contrast Sunlight Mode">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel gw-panel">
+      <div class="gw-top">
+        <div class="gw-info">
+          <div id="gw-status" class="gw-status">BLE: Disconnected</div>
+          <div id="sync-status" class="muted">0 pending sync</div>
+        </div>
+        <button id="btn-ble" class="btn btn-connect">Connect Node C</button>
+      </div>
+      <div class="gw-toolbar">
+        <button id="btn-voice-toggle" class="btn btn-ghost" aria-pressed="true">Voice: ON</button>
+        <button id="btn-sync" class="btn btn-ghost">Sync Now</button>
+      </div>
+    </section>
+
+    <section class="kpi-grid" aria-label="Impact Metrics">
+      <div class="kpi">
+        <span id="k-total" class="kpi-val">0</span>
+        <small id="t-ktotal">Total SOS</small>
+      </div>
+      <div class="kpi kpi-crit">
+        <span id="k-active" class="kpi-val">0</span>
+        <small id="t-kactive">Active</small>
+      </div>
+      <div class="kpi kpi-ok">
+        <span id="k-done" class="kpi-val">0</span>
+        <small id="t-kdone">Responded</small>
+      </div>
+      <div class="kpi">
+        <span id="k-hops" class="kpi-val">0</span>
+        <small id="t-khops">Multi-Hop</small>
+      </div>
+    </section>
+
+    <div id="live-announcer" class="sr-only" role="alert" aria-live="assertive"></div>
+
+    <section class="queue-section">
+      <div class="sec-head">
+        <h2 id="t-queue-head" class="sec-title">Emergency Triage Queue</h2>
+      </div>
+      <div id="queue-list" class="queue-list"></div>
+    </section>
+
+    <section class="panel cloud-panel">
+      <div class="gw-top">
+        <strong id="t-cloud-head" class="cloud-title">Cloud Relief HQ (ASDMA Sync)</strong>
+        <span id="cloud-badge" class="chip">Checking...</span>
+      </div>
+      <p id="cloud-summary" class="muted mono-meta">—</p>
+    </section>
+
+    <footer class="foot">
+      <span id="t-foot-note">Works offline in Airplane Mode + Bluetooth</span>
+      <div class="sim-row">
+        <button id="sim-water" class="btn-mini">Test #101 Flood</button>
+        <button id="sim-med" class="btn-mini">Test #102 Medical</button>
+        <button id="btn-clear-local" class="btn-mini btn-mini-danger">Clear Queue</button>
+      </div>
+    </footer>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
